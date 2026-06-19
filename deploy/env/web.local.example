@@ -1,0 +1,8 @@
+# Web — local development
+# cp deploy/env/web.local.example apps/web/.env
+
+# Server-side API target (browser requests are proxied via Next.js rewrites)
+API_URL=http://localhost:3001
+
+# Optional — phone testing on same Wi-Fi (stops Next.js cross-origin dev warning)
+# ALLOWED_DEV_ORIGINS=192.168.1.10

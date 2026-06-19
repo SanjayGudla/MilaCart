@@ -1,0 +1,10 @@
+# API — production (Render / Fly.io / Docker)
+# Copy to Render environment variables or fly secrets set
+
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/DB?sslmode=require
+PORT=3001
+HOST=0.0.0.0
+NODE_ENV=production
+
+# Must match your Vercel URL exactly (no trailing slash)
+CORS_ORIGIN=https://your-app.vercel.app

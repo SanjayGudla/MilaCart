@@ -1,0 +1,15 @@
+{
+  "extends": "@milacart/config/tsconfig.node.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../../packages/core" },
+    { "path": "../../packages/adapters/amazon" },
+    { "path": "../../packages/adapters/flipkart" },
+    { "path": "../../packages/adapters/myntra" }
+  ]
+}

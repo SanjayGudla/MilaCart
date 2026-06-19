@@ -1,0 +1,4 @@
+# Web — production (Vercel)
+# Set in Vercel project → Settings → Environment Variables
+
+API_URL=https://milacart-api.onrender.com

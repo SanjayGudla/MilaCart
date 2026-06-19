@@ -1,0 +1,25 @@
+{
+  "plugins": {
+    "amazon": {
+      "enabled": true,
+      "package": "@milacart/adapter-amazon",
+      "config": {
+        "affiliateTag": ""
+      }
+    },
+    "flipkart": {
+      "enabled": true,
+      "package": "@milacart/adapter-flipkart",
+      "config": {
+        "affiliateId": ""
+      }
+    },
+    "myntra": {
+      "enabled": true,
+      "package": "@milacart/adapter-myntra",
+      "config": {
+        "affiliateId": ""
+      }
+    }
+  }
+}

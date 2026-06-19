@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/adapters/amazon" },
+    { "path": "./packages/adapters/flipkart" },
+    { "path": "./packages/adapters/myntra" },
+    { "path": "./apps/api" },
+    { "path": "./apps/web" }
+  ]
+}

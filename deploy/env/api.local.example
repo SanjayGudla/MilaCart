@@ -1,0 +1,7 @@
+# API — local with deploy/docker-compose.yml Postgres
+# cp deploy/env/api.local.example apps/api/.env
+
+DATABASE_URL=postgresql://milacart:milacart@localhost:5433/milacart
+PORT=3001
+HOST=0.0.0.0
+CORS_ORIGIN=http://localhost:3000

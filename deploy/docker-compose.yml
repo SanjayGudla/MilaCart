@@ -1,0 +1,25 @@
+# Local Postgres — mirrors production (Neon) for dev/testing.
+# Start: docker compose -f deploy/docker-compose.yml up -d
+# Stop:  docker compose -f deploy/docker-compose.yml down
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: milacart-postgres
+    restart: unless-stopped
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_USER: milacart
+      POSTGRES_PASSWORD: milacart
+      POSTGRES_DB: milacart
+    volumes:
+      - milacart_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U milacart -d milacart"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  milacart_pg_data:

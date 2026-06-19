@@ -1,0 +1,137 @@
+site_name: MilaCart
+site_description: Developer documentation — architecture, design decisions, and reference for the MilaCart platform.
+site_url: https://milacart.dev/docs
+repo_url: https://github.com/your-org/milacart
+repo_name: milacart
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - getting-started/index.md
+      - getting-started/installation.md
+      - getting-started/local-development.md
+      - getting-started/project-structure.md
+  - Architecture:
+      - architecture/index.md
+      - architecture/system-overview.md
+      - architecture/monorepo.md
+      - architecture/data-flow.md
+  - Core Concepts:
+      - concepts/index.md
+      - concepts/carts-and-sharing.md
+      - concepts/product-resolution.md
+      - concepts/affiliate-redirects.md
+  - Plugin System:
+      - plugin-system/index.md
+      - plugin-system/store-adapter-interface.md
+      - plugin-system/url-handlers.md
+      - plugin-system/registry-and-loader.md
+  - Store Adapters:
+      - adapters/index.md
+      - adapters/amazon.md
+      - adapters/flipkart.md
+      - adapters/myntra.md
+      - adapters/adding-new-adapter.md
+  - API:
+      - api/index.md
+      - api/routes.md
+      - api/database.md
+      - api/services.md
+  - Web App:
+      - web/index.md
+      - web/pages-and-routes.md
+      - web/components.md
+      - web/pwa-and-share-target.md
+  - Configuration:
+      - configuration/index.md
+      - configuration/environment-variables.md
+      - configuration/adapters-config.md
+  - Deployment:
+      - deployment/index.md
+  - Maintaining Docs: contributing.md
+  - Architecture Decisions:
+      - decisions/index.md
+      - decisions/001-plugin-based-adapters.md
+      - decisions/002-sync-parse-async-resolve.md
+      - decisions/003-url-handler-pipeline.md
+      - decisions/004-best-effort-enrichment.md
+      - decisions/005-affiliate-via-server-redirect.md
+      - decisions/006-share-slug-not-cart-id.md
+      - decisions/007-no-auth-mvp.md
+      - decisions/008-split-deploy-vercel-render.md
+      - decisions/009-postgresql-prisma.md
+      - decisions/010-fastify-over-express.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-org/milacart
+  generator: false
+
+copyright: Copyright &copy; 2025 MilaCart

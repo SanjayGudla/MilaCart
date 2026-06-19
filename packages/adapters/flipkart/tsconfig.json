@@ -1,0 +1,10 @@
+{
+  "extends": "@milacart/config/tsconfig.adapter.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"],
+  "references": [{ "path": "../../core" }]
+}

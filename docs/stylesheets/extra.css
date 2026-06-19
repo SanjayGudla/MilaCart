@@ -1,0 +1,102 @@
+/* Clean, standard docs look — let Material handle layout; only polish details */
+
+/* Light: white content, soft sidebar (Confluence-style) */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: #172b4d;
+  --md-default-fg-color--light: #44546f;
+  --md-code-bg-color: #f4f5f7;
+  --md-code-fg-color: #172b4d;
+  --md-typeset-a-color: #0052cc;
+}
+
+[data-md-color-scheme="default"] .md-sidebar--primary,
+[data-md-color-scheme="default"] .md-sidebar--secondary {
+  background-color: #fafbfc;
+}
+
+[data-md-color-scheme="default"] .md-header {
+  background-color: #3d4f6f;
+}
+
+[data-md-color-scheme="default"] .md-tabs {
+  background-color: #4a5d7a;
+}
+
+/* Dark: readable slate, not flat grey */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #1d2125;
+  --md-default-fg-color: #dee4ea;
+  --md-code-bg-color: #282e33;
+  --md-typeset-a-color: #8fb8ff;
+}
+
+/* Code blocks — clear separation from body text */
+.md-typeset pre > code {
+  box-shadow: none;
+}
+
+.highlight pre,
+.md-typeset pre {
+  border-radius: 6px;
+  border: 1px solid #091e4224;
+}
+
+[data-md-color-scheme="slate"] .highlight pre,
+[data-md-color-scheme="slate"] .md-typeset pre {
+  border-color: #ffffff1a;
+}
+
+/* Tables */
+.md-typeset table:not([class]) {
+  border: 1px solid #091e4224;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: #f4f5f7;
+  font-weight: 600;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  background-color: #282e33;
+}
+
+/* Admonitions — subtle, not heavy shadows */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 6px;
+  border: 1px solid #091e4224;
+  box-shadow: none;
+}
+
+/* Active nav — clear but not loud */
+.md-nav__link--active {
+  font-weight: 600;
+}
+
+/* Content width — comfortable reading */
+.md-grid {
+  max-width: 1440px;
+}
+
+.md-content__inner {
+  margin-bottom: 1.5rem;
+}
+
+/* Headings — slightly tighter hierarchy */
+.md-typeset h1 {
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-weight: 600;
+  border-bottom: 1px solid #091e4218;
+  padding-bottom: 0.3rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  border-bottom-color: #ffffff18;
+}

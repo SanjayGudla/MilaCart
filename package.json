@@ -1,0 +1,26 @@
+{
+  "name": "milacart",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "predev": "node -e \"require('node:fs').accessSync('node_modules/typescript/lib/lib.es2022.d.ts')\"",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "docs:serve": "mkdocs serve",
+    "docs:build": "mkdocs build",
+    "postinstall": "pnpm --filter @milacart/api db:generate",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^9.39.4",
+    "turbo": "^2.5.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
