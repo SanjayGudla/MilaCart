@@ -27,8 +27,8 @@ This starts Postgres with:
 
 | Setting | Value |
 |---------|-------|
-| User | `milacart` |
-| Password | `milacart` |
+| User | `POSTGRES_USER` in `deploy/docker-compose.yml` |
+| Password | `POSTGRES_PASSWORD` in `deploy/docker-compose.yml` |
 | Database | `milacart` |
 | Port | `5433` (host) → `5432` (container) |
 

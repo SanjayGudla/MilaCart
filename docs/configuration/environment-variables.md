@@ -15,7 +15,7 @@ Templates: `deploy/env/api.local.example`, `deploy/env/api.production.example`
 ### Local example
 
 ```env
-DATABASE_URL=postgresql://milacart:milacart@localhost:5433/milacart
+DATABASE_URL=postgresql://USER:PASSWORD@localhost:5433/milacart
 PORT=3001
 HOST=0.0.0.0
 CORS_ORIGIN=http://localhost:3000
@@ -24,7 +24,7 @@ CORS_ORIGIN=http://localhost:3000
 ### Production example
 
 ```env
-DATABASE_URL=postgresql://user:pass@host/db?sslmode=require
+DATABASE_URL=postgresql://USER:PASSWORD@HOST/DB?sslmode=require
 PORT=3001
 HOST=0.0.0.0
 CORS_ORIGIN=https://milacart.vercel.app

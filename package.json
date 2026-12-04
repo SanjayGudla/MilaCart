@@ -1,5 +1,6 @@
 {
   "name": "milacart",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "build": "turbo run build",

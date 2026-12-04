@@ -116,8 +116,10 @@ docker compose -f deploy/docker-compose.yml up -d
 Connection string:
 
 ```
-postgresql://milacart:milacart@localhost:5433/milacart
+postgresql://USER:PASSWORD@localhost:5433/milacart
 ```
+
+Replace `USER` and `PASSWORD` with the `POSTGRES_USER` / `POSTGRES_PASSWORD` values in `deploy/docker-compose.yml`.
 
 See [ADR-009](../decisions/009-postgresql-prisma.md).
 
